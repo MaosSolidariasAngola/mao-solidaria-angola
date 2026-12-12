@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-AO">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123b32"><meta name="description" content="Mão Solidária Angola — pequenos gestos, grandes transformações.">
+<title>Mão Solidária Angola</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+ <a class="brand" href="#inicio"><span class="brand-icon">♡</span><span>MÃO <b>SOLIDÁRIA</b><small>ANGOLA</small></span></a>
+ <button class="menu" id="menuBtn" aria-label="Abrir menu">☰</button>
+ <nav id="nav"><a href="#inicio">Início</a><a href="#causas">Causas</a><a href="#sos">S.O.S</a><a href="#doar">Doar</a><a href="#transparencia">Transparência</a><button class="nav-admin" id="adminOpen">Área do grupo</button></nav>
+</header>
+<main>
+<section class="hero" id="inicio"><div class="hero-copy"><span class="eyebrow">SOLIDARIEDADE QUE TRANSFORMA</span>
+<h1>Pequenos gestos.<br><em>Grandes transformações.</em></h1>
+<p>Uma contribuição simbólica pode ajudar a levar esperança a quem mais precisa. Junta-te a esta corrente de solidariedade em Angola.</p>
+<div class="actions"><a class="btn primary" href="#doar">Quero doar →</a><a class="btn ghost" href="#causas">Conhecer as causas</a></div>
+<div class="trust">♡ Cada gesto conta. Cada vida importa.</div></div>
+<div class="hero-art"><div class="sun"></div><div class="hands">🤝</div><div class="circle-text">JUNTOS PODEMOS MAIS</div></div></section>
+
+<section class="section" id="doar"><div class="section-heading"><span class="eyebrow">FAÇA PARTE DA MUDANÇA</span><h2>A tua ajuda começa aqui.</h2><p>Escolhe uma contribuição simbólica. Não existe gesto pequeno quando a intenção é ajudar.</p></div>
+<div class="donation-card"><div><h3>Escolhe o valor</h3><p class="muted">Contribuição em kwanzas (AOA)</p>
+<div class="amounts" id="amounts"><button data-value="10">10<small>Kz</small></button><button data-value="20">20<small>Kz</small></button><button data-value="30">30<small>Kz</small></button><button data-value="40">40<small>Kz</small></button><button class="selected" data-value="50">50<small>Kz</small></button></div>
+<label for="causeSelect">Destinar a contribuição</label><select id="causeSelect"><option>Fundo geral de solidariedade</option><option>Saúde</option><option>Alimentação</option><option>Emergência S.O.S</option></select>
+</div><div class="payment"><h3>Contribui pelos canais indicados</h3>
+<div class="pay-option"><span class="pay-icon">▤</span><div class="pay-details"><b>UNITEL MONEY</b><strong id="unitelNumber">947709804</strong><small>Número indicado pelo grupo</small></div><button class="copy" data-copy="947709804">Copiar</button></div>
+<div class="pay-option"><span class="pay-icon">▣</span><div class="pay-details"><b>Transferência bancária • IBAN</b><strong class="iban" id="iban">AO06005500005543280710197</strong><small>IBAN indicado pelo grupo</small></div><button class="copy" data-copy="AO06005500005543280710197">Copiar</button></div>
+<div class="notice"><b>Antes de transferir:</b> confirma que o titular da conta corresponde ao responsável autorizado pela campanha. Guarda o comprovativo e envia-o através do formulário abaixo. A aplicação não confirma automaticamente pagamentos.</div>
+<button class="btn primary full" id="receiptOpen">Enviar comprovativo</button><p class="tiny muted">A confirmação da doação depende da verificação manual pelo grupo.</p>
+</div></div></section>
+
+<section class="section soft" id="causas"><div class="section-heading"><span class="eyebrow">ONDE A AJUDA CHEGA</span><h2>Causas que merecem atenção.</h2><p>Campanhas com objectivos claros, beneficiários identificados com consentimento e actualizações públicas.</p></div>
+<div class="cards" id="campaignCards">
+<article class="cause"><div class="cause-art health">✚</div><div class="cause-body"><span class="pill">SAÚDE</span><h3>Cuidados e assistência médica</h3><p>Apoio a pessoas e famílias com necessidades de saúde devidamente verificadas.</p><a href="#doar">Apoiar esta causa →</a></div></article>
+<article class="cause"><div class="cause-art food">♡</div><div class="cause-body"><span class="pill">ALIMENTAÇÃO</span><h3>Um prato à mesa</h3><p>Mobilização de apoio alimentar para famílias em situação de vulnerabilidade.</p><a href="#doar">Apoiar esta causa →</a></div></article>
+<article class="cause" id="sos"><div class="cause-art sos">SOS</div><div class="cause-body"><span class="pill urgent">S.O.S • URGENTE</span><h3>Resposta a situações urgentes</h3><p>Encaminhamento de pedidos prioritários após avaliação e confirmação das informações.</p><a href="#doar">Apoiar esta causa →</a></div></article>
+</div><div class="callout"><div><span class="eyebrow">PRECISA DE AJUDA?</span><h3>Partilhe um pedido de apoio.</h3><p>Os pedidos serão analisados antes de serem publicados, protegendo a dignidade e a privacidade dos beneficiários.</p></div><a class="btn dark" href="mailto:contacto@maosolidaria.ao?subject=Pedido%20de%20apoio">Apresentar pedido</a></div></section>
+
+<section class="section" id="transparencia"><div class="section-heading"><span class="eyebrow">CONFIANÇA EM PRIMEIRO LUGAR</span><h2>Transparência é compromisso.</h2><p>Consulte o resumo de actividade. Os valores só devem ser actualizados depois de verificados pelo grupo.</p></div>
+<div class="stats"><div><span class="stat-label">Contribuições confirmadas</span><strong id="totalDonations">0 Kz</strong></div><div><span class="stat-label">Doações verificadas</span><strong id="donationCount">0</strong></div><div><span class="stat-label">Despesas registadas</span><strong id="totalExpenses">0 Kz</strong></div><div><span class="stat-label">Saldo registado</span><strong id="balance">0 Kz</strong></div></div>
+<div class="report"><div><h3>Movimentos publicados</h3><p class="muted">O relatório será preenchido após validação dos movimentos.</p></div><div id="reportList" class="report-list"><p class="empty">Ainda não existem movimentos publicados nesta demonstração.</p></div></div>
+<div class="principles"><div><span>01</span><h3>Identificação</h3><p>Explicar quem organiza a campanha e quem será beneficiado, respeitando a privacidade.</p></div><div><span>02</span><h3>Objectivo público</h3><p>Indicar a meta, o prazo e a finalidade de cada angariação.</p></div><div><span>03</span><h3>Comprovativos</h3><p>Publicar relatórios e evidências de utilização dos fundos, protegendo dados pessoais.</p></div></div>
+</section>
+</main>
+<footer><div class="brand light"><span class="brand-icon">♡</span><span>MÃO <b>SOLIDÁRIA</b><small>ANGOLA</small></span></div><p>Pequenos gestos. Grandes transformações.</p><small>Iniciativa independente • Versão inicial</small><p class="disclaimer">Esta versão é demonstrativa. Os registos são guardados apenas neste navegador e não são partilhados com outros visitantes.</p></footer>
+
+<div class="modal" id="receiptModal"><div class="modal-card"><button class="close" data-close="receiptModal">×</button><span class="eyebrow">CONFIRMAÇÃO DE CONTRIBUIÇÃO</span><h2>Enviar comprovativo</h2><p class="muted">Preenche os dados e selecciona o comprovativo. Nesta versão, o ficheiro fica apenas no teu dispositivo; ainda não é enviado ao grupo.</p>
+<form id="receiptForm"><label>Nome ou identificação (opcional)<input id="donorName" maxlength="80" placeholder="O teu nome"></label><label>Valor transferido (Kz)<input id="receiptAmount" type="number" min="1" required placeholder="Ex.: 50"></label><label>Campanha<select id="receiptCause"><option>Fundo geral de solidariedade</option><option>Saúde</option><option>Alimentação</option><option>Emergência S.O.S</option></select></label><label>Comprovativo (imagem ou PDF)<input id="receiptFile" type="file" accept="image/*,.pdf" required></label><div id="fileStatus" class="file-status"></div><button class="btn primary full" type="submit">Registar neste dispositivo</button></form><div class="notice">Não introduzas PIN, palavra-passe, códigos secretos ou dados completos do cartão.</div></div></div>
+
+<div class="modal" id="adminModal"><div class="modal-card wide"><button class="close" data-close="adminModal">×</button><span class="eyebrow">GESTÃO LOCAL • DEMONSTRAÇÃO</span><h2>Área do grupo</h2><div class="warning"><b>Atenção:</b> esta área não tem autenticação segura nem sincronização online. Qualquer pessoa com acesso a este navegador pode alterar os dados locais. Não a uses para gerir fundos reais.</div>
+<div class="admin-grid"><form id="movementForm"><h3>Publicar movimento verificado</h3><label>Tipo<select id="movementType"><option value="donation">Contribuição recebida</option><option value="expense">Despesa realizada</option></select></label><label>Descrição<input id="movementDescription" maxlength="120" required placeholder="Ex.: Apoio alimentar campanha X"></label><label>Valor (Kz)<input id="movementAmount" type="number" min="1" required></label><label>Data<input id="movementDate" type="date" required></label><button class="btn primary full">Adicionar ao relatório local</button></form>
+<form id="campaignForm"><h3>Adicionar campanha</h3><label>Categoria<select id="campaignCategory"><option>SAÚDE</option><option>ALIMENTAÇÃO</option><option>S.O.S • URGENTE</option><option>CAUSA SOCIAL</option></select></label><label>Título<input id="campaignTitle" maxlength="80" required></label><label>Descrição<textarea id="campaignDescription" maxlength="220" required></textarea></label><button class="btn dark full">Adicionar campanha local</button></form></div>
+<div class="admin-bottom"><button class="btn ghost" id="exportData">Exportar relatório CSV</button><button class="btn danger" id="clearData">Apagar dados locais</button></div><p class="tiny muted">Os dados desta área ficam guardados apenas no armazenamento local deste navegador. Não representam um registo oficial nem uma contabilidade validada.</p></div></div>
+<div class="toast" id="toast" role="status"></div><script src="app.js"></script>
+</body></html>
